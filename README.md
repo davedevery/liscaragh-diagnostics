@@ -24,3 +24,7 @@ The Log4j search by filename misses copies nested in other archives. `-ScanArchi
 ## Disclosure
 
 Published by Liscaragh Software, which makes Liscaragh Assure and Liscaragh Migrate. These scripts are separate from those products and need neither.
+
+## Licence
+
+MIT. See LICENSE.
